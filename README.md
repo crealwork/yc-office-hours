@@ -33,7 +33,7 @@ Copy the skill folder to your Claude Code skills directory:
 
 ```bash
 # Clone
-git clone https://github.com/danjkim/yc-office-hours.git
+git clone https://github.com/crealwork/yc-office-hours.git
 
 # Copy to Claude Code skills
 cp -r yc-office-hours ~/.claude/skills/yc-office-hours
